@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="footer waves">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c4ab6"/>
+      <stop offset="1" stop-color="#2a1b4d"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".35"/>
+    </linearGradient>
+    <mask id="m"><rect width="1200" height="170" fill="url(#fade)"/></mask>
+  </defs>
+  <g mask="url(#m)">
+    <path d="M0 70 C100 54 100 54 200 70 C300 86 300 86 400 70 C500 54 500 54 600 70 C700 86 700 86 800 70 C900 54 900 54 1000 70 C1100 86 1100 86 1200 70 C1300 54 1300 54 1400 70 C1500 86 1500 86 1600 70 C1700 54 1700 54 1800 70 C1900 86 1900 86 2000 70 C2100 54 2100 54 2200 70 C2300 86 2300 86 2400 70 V170 H0Z" fill="#c393ef" fill-opacity=".18">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="26s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 92 C75 78 75 78 150 92 C225 106 225 106 300 92 C375 78 375 78 450 92 C525 106 525 106 600 92 C675 78 675 78 750 92 C825 106 825 106 900 92 C975 78 975 78 1050 92 C1125 106 1125 106 1200 92 C1275 78 1275 78 1350 92 C1425 106 1425 106 1500 92 C1575 78 1575 78 1650 92 C1725 106 1725 106 1800 92 C1875 78 1875 78 1950 92 C2025 106 2025 106 2100 92 C2175 78 2175 78 2250 92 C2325 106 2325 106 2400 92 V170 H0Z" fill="#8e75b9" fill-opacity=".35">
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="19s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 116 C100 104 100 104 200 116 C300 128 300 128 400 116 C500 104 500 104 600 116 C700 128 700 128 800 116 C900 104 900 104 1000 116 C1100 128 1100 128 1200 116 C1300 104 1300 104 1400 116 C1500 128 1500 128 1600 116 C1700 104 1700 104 1800 116 C1900 128 1900 128 2000 116 C2100 104 2100 104 2200 116 C2300 128 2300 128 2400 116 V170 H0Z" fill="url(#f)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="600" y="152" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="15" fill="#f3e8ff" fill-opacity=".9">{ "driven_by": "consistency", "powered_by": "curiosity" }</text>
+</svg>
