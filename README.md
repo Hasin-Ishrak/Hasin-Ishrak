@@ -1,20 +1,15 @@
 <!-- ═════════════════════════════ HEADER ═════════════════════════════ -->
 <div align="center">
 
-<a href="https://hasin-ishrak.github.io/">
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hasin-Ishrak/Hasin-Ishrak/main/assets/header-mobile.svg"/>
   <img src="./assets/header.svg" width="100%" alt="Hasin Ishrak, Full-Stack Developer and Competitive Programmer"/>
-</a>
+</picture>
 
-<a href="https://hasin-ishrak.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=C393EF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+backend-first;NestJS+%C2%B7+Express+%C2%B7+FastAPI+APIs+that+hold+steady;Calm+interfaces+in+Next.js+16+%26+React+19;Competitive+Programmer+%C2%B7+1500%2B+problems+solved;Software+that%27s+fast%2C+honest+%26+a+little+beautiful" alt="Typing SVG"/>
-</a>
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=C393EF&center=true&vCenter=true&width=640&lines=I+build+the+parts+you+don%27t+see+first;Then+I+give+them+a+calm+face;Little+and+often+beats+loud+and+rare;Fail+gently.+Leave+it+readable.;Software+that%27s+fast%2C+honest+%26+a+little+beautiful" alt="Typing SVG"/>
 
 <a href="https://hasin-ishrak.github.io/"><img src="https://img.shields.io/badge/Portfolio-6c4ab6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://hasin-ishrak.github.io/assets/Hasin_Ishrak_CV.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-161b22?style=for-the-badge&logo=readthedocs&logoColor=c393ef" alt="Résumé"/></a>
-<a href="mailto:ishrakhasin758@gmail.com"><img src="https://img.shields.io/badge/Email_me-161b22?style=for-the-badge&logo=gmail&logoColor=c393ef" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/-hasin-ishrak-/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2MzOTNlZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=hasin-ishrak&label=profile%20views&color=6c4ab6&style=flat-square&labelColor=161b22" alt="Profile views"/>
 <a href="https://github.com/Hasin-Ishrak?tab=followers"><img src="https://img.shields.io/github/followers/Hasin-Ishrak?label=followers&style=flat-square&color=6c4ab6&labelColor=161b22&logo=github&logoColor=c393ef" alt="Followers"/></a>
@@ -27,31 +22,17 @@
 <!-- ═════════════════════════════ ABOUT ═════════════════════════════ -->
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt=""/> Hello there, fellow <code>&lt;developers/&gt;</code></h2>
 
-<img align="right" width="340" src="./assets/1747066072126.gif" alt="Coding animation"/>
+<img align="right" width="40%" src="./assets/coding.png" alt="A robot typing at a keyboard"/>
 
-I'm **Hasin Ishrak**, a final-year **Software Engineering** student at **SUST** and a full-stack developer with a soft spot for the backend, *the part nobody notices until it breaks.*
+I'm a final-year **Software Engineering** student at **SUST** with a soft spot for the backend, *the part nobody notices until it breaks.*
 
 - 🛠️ &nbsp;I build **NestJS / Express APIs**, job queues, WebSocket & SSE features and **PostgreSQL** schemas that hold steady
 - 🎨 &nbsp;Then I give them a calm face in **Next.js 16 / React 19**
 - 📱 &nbsp;When an idea wants to be a phone app, I build it in **Flutter**
-- 🧠 &nbsp;Competitive programming is my daily stretch: **1500+ problems** and counting
-- 🤝 &nbsp;Assistant General Secretary at **SWE Society, SUST**
+- 🧠 &nbsp;Competitive programming is my daily stretch; it taught me to stay calm when nothing works
 - 🌍 &nbsp;Based in **Dhaka, Bangladesh**
-- 📫 &nbsp;[ishrakhasin758@gmail.com](mailto:ishrakhasin758@gmail.com)
 
 <br clear="right"/>
-
-```ts
-const hasin = {
-  role:        "Full-Stack Developer · backend-first",
-  studying:    "BSc (Engg.) Software Engineering @ SUST",
-  building:    ["queue-driven APIs", "real-time features", "calm dark-mode UIs"],
-  exploring:   ["Distributed Systems", "Machine Learning", "pgvector search"],
-  askMeAbout:  ["NestJS", "PostgreSQL", "Next.js", "graphs & DP"],
-  dailyHabit:  "one more problem before bed",
-  motto:       "software that's fast, honest and a little bit beautiful",
-};
-```
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -131,13 +112,13 @@ const hasin = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Dress.png" width="24" alt=""/> <a href="https://mohor-fashion.vercel.app/">Mohor</a> <sup><kbd>live</kbd></sup></h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Dress.png" width="24" alt=""/> <a href="https://github.com/Ashraful-Alam-dev/Mohor">Mohor</a></h3>
       <sub><code>frontend</code> · <code>e-commerce</code> · <code>team project</code></sub>
       <p>A fashion marketplace. I built the whole <b>Next.js 16 / React 19</b> frontend: storefront, role-protected admin panel, phone-OTP sign-in and light/dark themes.</p>
       <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=c393ef" alt="React"/>
       <img src="https://img.shields.io/badge/Tailwind_v4-161b22?style=flat-square&logo=tailwindcss&logoColor=c393ef" alt="Tailwind CSS"/>
       <img src="https://img.shields.io/badge/Framer_Motion-161b22?style=flat-square&logo=framer&logoColor=c393ef" alt="Framer Motion"/>
-      <br/><a href="https://mohor-fashion.vercel.app/">Live demo</a> · <a href="https://github.com/Ashraful-Alam-dev/Mohor">Code</a>
+      <br/><a href="https://mohor-fashion.vercel.app/"><b>▶ Live demo</b></a>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Money%20with%20Wings.png" width="24" alt=""/> <a href="https://github.com/Hasin-Ishrak/Pocket-Khoroch">Pocket Khoroch</a></h3>
@@ -150,13 +131,13 @@ const hasin = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="24" alt=""/> <a href="https://github.com/Hasin-Ishrak/Quiz-App">Brain Games</a> <sup><kbd>live</kbd></sup></h3>
+      <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="24" alt=""/> <a href="https://github.com/Hasin-Ishrak/Quiz-App">Brain Games</a></h3>
       <sub><code>mobile</code> · <code>FastAPI</code> · <code>billing</code></sub>
       <p>Quizzes that write themselves, billed through your mobile balance. <b>Gemini</b>-generated quizzes, a global leaderboard and carrier billing on a Dockerized <b>FastAPI</b> service.</p>
       <img src="https://img.shields.io/badge/Flutter-161b22?style=flat-square&logo=flutter&logoColor=c393ef" alt="Flutter"/>
       <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=c393ef" alt="FastAPI"/>
       <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=c393ef" alt="Docker"/>
-      <br/><a href="https://bdappsdigitalapps.com/Hasin46/BrainGames.php">Live app</a> · <a href="https://github.com/Hasin-Ishrak/Quiz-App">Code</a>
+      <br/><a href="https://bdappsdigitalapps.com/Hasin46/BrainGames.php"><b>▶ Live app</b></a>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Bank.png" width="24" alt=""/> <a href="https://github.com/Hasin-Ishrak/Bank-Management-System">Bank Management System</a></h3>
@@ -178,10 +159,13 @@ const hasin = {
 
 <div align="center">
 
-<img src="./assets/cp-stats.svg" width="100%" alt="1500+ problems solved, Codeforces max 1343 (Pupil), CodeChef max 1675 (3 star), 219-day max streak"/>
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Hasin-Ishrak/Hasin-Ishrak/main/assets/cp-stats-mobile.svg"/>
+  <img src="./assets/cp-stats.svg" width="100%" alt="1500+ problems solved, Codeforces max 1343 (Pupil), CodeChef max 1675 (3 star), 219-day max streak"/>
+</picture>
 
 <a href="https://codeforces.com/profile/Hasin_Ishrak"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3DHasin_Ishrak&query=%24.result%5B0%5D.rating&label=Codeforces&logo=codeforces&logoColor=c393ef&labelColor=161b22&color=6c4ab6&style=for-the-badge" alt="Codeforces rating"/></a>
-<a href="https://www.codechef.com/users/ishrak0hasin"><img src="https://img.shields.io/badge/CodeChef-3%E2%98%85-6c4ab6?style=for-the-badge&logo=codechef&logoColor=c393ef&labelColor=161b22" alt="CodeChef 3 star"/></a>
+<a href="https://www.codechef.com/users/ishrak0hasin"><img src="https://img.shields.io/badge/CodeChef-161b22?style=for-the-badge&logo=codechef&logoColor=c393ef" alt="CodeChef"/></a>
 <a href="https://leetcode.com/u/ishrak0hasin/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=c393ef" alt="LeetCode"/></a>
 <a href="https://atcoder.jp/users/ishrak0hasin"><img src="https://img.shields.io/badge/AtCoder-161b22?style=for-the-badge&logo=atcoder&logoColor=c393ef" alt="AtCoder"/></a>
 <a href="https://www.hackerrank.com/profile/ishrakhasin758"><img src="https://img.shields.io/badge/HackerRank-161b22?style=for-the-badge&logo=hackerrank&logoColor=c393ef" alt="HackerRank"/></a>
@@ -189,7 +173,7 @@ const hasin = {
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/ishrak0hasin/"><img src="https://leetcard.jacoblin.cool/ishrak0hasin?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=10&colors=%230d1117,%2321262d,%23e6edf3,%238b949e,%23c393ef,%23c393ef,%238e75b9,%236c4ab6" width="520" alt="LeetCode stats"/></a>
+<img src="https://leetcard.jacoblin.cool/ishrak0hasin?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=10&colors=%230d1117,%2321262d,%23e6edf3,%238b949e,%23c393ef,%23c393ef,%238e75b9,%236c4ab6" width="520" alt="LeetCode stats"/>
 
 <sub><i>Ratings rise and fall. The habit of sitting with a hard problem is the part I keep.</i></sub>
 
@@ -233,10 +217,11 @@ const hasin = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hasin-Ishrak&show_icons=true&hide=stars,issues&rank_icon=github&bg_color=0d1117&title_color=c393ef&icon_color=8e75b9&text_color=c9d1d9&ring_color=c393ef&border_color=30363d&border_radius=10" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=Hasin-Ishrak&layout=compact&langs_count=8&bg_color=0d1117&title_color=c393ef&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Hasin-Ishrak&show_icons=true&hide=stars,issues&rank_icon=github&bg_color=0d1117&title_color=c393ef&icon_color=8e75b9&text_color=c9d1d9&ring_color=c393ef&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=Hasin-Ishrak&layout=compact&langs_count=8&bg_color=0d1117&title_color=c393ef&text_color=c9d1d9&hide_border=true" alt="Top languages"/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Hasin-Ishrak&background=0D1117&border=30363D&stroke=30363D&ring=C393EF&fire=C393EF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=C393EF&sideLabels=8B949E&dates=8B949E&border_radius=10" alt="GitHub streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Hasin-Ishrak&background=0D1117&border=30363D&stroke=30363D&ring=C393EF&fire=C393EF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=C393EF&sideLabels=8B949E&dates=8B949E&border_radius=10" alt="GitHub streak"/>
+<img width="27%" src="./assets/cc.png" alt="Animated line-art cube by PI-SLICES"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hasin-Ishrak/Hasin-Ishrak/output/github-snake-dark.svg"/>
@@ -262,7 +247,6 @@ const hasin = {
 <a href="https://www.facebook.com/hasin.ishrak.723459"><img src="https://img.shields.io/badge/Facebook-161b22?style=for-the-badge&logo=facebook&logoColor=c393ef" alt="Facebook"/></a>
 <a href="https://www.instagram.com/_hasin_ishrak_/"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=c393ef" alt="Instagram"/></a>
 <a href="https://discord.gg/hasinishrak"><img src="https://img.shields.io/badge/Discord-161b22?style=for-the-badge&logo=discord&logoColor=c393ef" alt="Discord"/></a>
-<a href="https://hasin-ishrak.github.io/"><img src="https://img.shields.io/badge/Portfolio-6c4ab6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Hasin Ishrak, Full-Stack Developer and Competitive Programmer">
+  <title>Hasin Ishrak, Full-Stack Developer and Competitive Programmer</title>
+  <defs>
+    <clipPath id="clip"><rect width="640" height="400" rx="18"/></clipPath>
+    <radialGradient id="g1" cx="18%" cy="0%" r="60%">
+      <stop offset="0" stop-color="#6c4ab6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#6c4ab6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="88%" cy="100%" r="55%">
+      <stop offset="0" stop-color="#c393ef" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#c393ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#f3e8ff"/>
+      <stop offset=".45" stop-color="#c393ef"/>
+      <stop offset="1" stop-color="#8e75b9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="640 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3e8ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f3e8ff" stop-opacity=".9"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#c393ef" stroke-opacity=".045"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .star{animation:tw 3s ease-in-out infinite;opacity:.2}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+    .pulse{animation:pulse 7s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+    .up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .shoot{animation:shoot 9s linear infinite;opacity:0}
+    @keyframes shoot{0%{transform:translate(0,0);opacity:0}2%{opacity:1}9%{transform:translate(224px,80px);opacity:0}100%{transform:translate(224px,80px);opacity:0}}
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="640" height="400" fill="#0d1117"/>
+    <rect width="640" height="400" fill="url(#grid)"/>
+    <rect class="pulse" width="640" height="400" fill="url(#g1)"/>
+    <rect class="pulse" width="640" height="400" fill="url(#g2)" style="animation-delay:3.5s"/>
+    <circle class="star" cx="20.1" cy="180.9" r="0.94" fill="#c393ef" style="animation-delay:0.18s;animation-duration:5.08s"/><circle class="star" cx="104.4" cy="156.9" r="1.32" fill="#f3e8ff" style="animation-delay:3.31s;animation-duration:3.65s"/><circle class="star" cx="135.9" cy="227.4" r="1.50" fill="#c393ef" style="animation-delay:0.05s;animation-duration:3.65s"/><circle class="star" cx="333.3" cy="54.9" r="1.35" fill="#c393ef" style="animation-delay:3.84s;animation-duration:3.46s"/><circle class="star" cx="31.2" cy="278.3" r="1.63" fill="#f3e8ff" style="animation-delay:3.80s;animation-duration:3.36s"/><circle class="star" cx="499.7" cy="361.3" r="1.52" fill="#c393ef" style="animation-delay:4.00s;animation-duration:4.90s"/><circle class="star" cx="591.1" cy="319.4" r="0.99" fill="#c393ef" style="animation-delay:3.50s;animation-duration:2.50s"/><circle class="star" cx="590.7" cy="217.9" r="1.45" fill="#c393ef" style="animation-delay:2.04s;animation-duration:5.06s"/><circle class="star" cx="576.6" cy="379.3" r="1.10" fill="#f3e8ff" style="animation-delay:3.24s;animation-duration:4.02s"/><circle class="star" cx="48.7" cy="38.7" r="1.66" fill="#c393ef" style="animation-delay:0.44s;animation-duration:3.55s"/><circle class="star" cx="350.4" cy="353.0" r="0.64" fill="#c393ef" style="animation-delay:3.92s;animation-duration:5.48s"/><circle class="star" cx="359.1" cy="153.0" r="1.40" fill="#c393ef" style="animation-delay:2.01s;animation-duration:3.42s"/><circle class="star" cx="174.0" cy="366.5" r="1.30" fill="#f3e8ff" style="animation-delay:3.64s;animation-duration:2.94s"/><circle class="star" cx="597.0" cy="268.7" r="0.90" fill="#c393ef" style="animation-delay:3.31s;animation-duration:3.59s"/><circle class="star" cx="80.3" cy="307.3" r="1.72" fill="#c393ef" style="animation-delay:1.05s;animation-duration:4.77s"/><circle class="star" cx="537.1" cy="176.5" r="0.50" fill="#c393ef" style="animation-delay:0.08s;animation-duration:2.60s"/><circle class="star" cx="403.4" cy="376.3" r="1.19" fill="#c393ef" style="animation-delay:3.03s;animation-duration:3.02s"/><circle class="star" cx="90.6" cy="246.7" r="1.64" fill="#f3e8ff" style="animation-delay:1.99s;animation-duration:4.18s"/><circle class="star" cx="327.0" cy="351.9" r="1.05" fill="#c393ef" style="animation-delay:0.66s;animation-duration:5.01s"/>
+    <g class="shoot"><line x1="32" y1="30" x2="80" y2="62" stroke="url(#trail)" stroke-width="2" stroke-linecap="round"/></g>
+    <g class="shoot" style="animation-delay:4.5s"><line x1="371.2" y1="10" x2="409.6" y2="35" stroke="url(#trail)" stroke-width="1.6" stroke-linecap="round"/></g>
+
+    <!-- orbit ornament -->
+    <g transform="translate(548 62)" opacity=".9">
+      <ellipse rx="50" ry="16" fill="none" stroke="#c393ef" stroke-opacity=".25" transform="rotate(-18)"/>
+      <circle r="9" fill="#6c4ab6"/><circle r="9" fill="url(#g2)"/>
+      <circle r="3.5" fill="#f3e8ff">
+        <animateMotion dur="6s" repeatCount="indefinite" path="M50 0A50 16 0 1 1 -50 0A50 16 0 1 1 50 0" rotate="0"/>
+      </circle>
+      <animateTransform attributeName="transform" type="translate" values="548 62;548 54;548 62" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(82 362)" opacity=".85">
+      <text font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="34" font-weight="700" fill="#c393ef" fill-opacity=".16" text-anchor="middle">&lt;/&gt;</text>
+      <animateTransform attributeName="transform" type="translate" values="82 362;82 354;82 362" dur="5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- text -->
+    <g class="up" style="animation-delay:.1s">
+      <text x="320" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="20" fill="#8b949e"><tspan fill="#c393ef">hasin@sust</tspan>:<tspan fill="#8e75b9">~</tspan>$ whoami<tspan class="cursor" fill="#c393ef"> ▌</tspan></text>
+    </g>
+    <g class="up" style="animation-delay:.35s">
+      <text x="320" y="204" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="1.5" fill="#c393ef" opacity=".35" filter="url(#glow)">Hasin Ishrak</text>
+      <text x="320" y="204" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="1.5" fill="url(#name)">Hasin Ishrak</text>
+    </g>
+    <g class="up" style="animation-delay:0.70s">
+      <text x="320" y="260" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="27" fill="#e6edf3" letter-spacing=".4">Full-Stack Developer</text>
+    </g>
+    <g class="up" style="animation-delay:0.85s">
+      <text x="320" y="300" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="27" fill="#e6edf3" letter-spacing=".4"><tspan fill="#c393ef">✦</tspan> Competitive Programmer <tspan fill="#c393ef">✦</tspan></text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="639" height="399" rx="18" fill="none" stroke="#30363d"/>
+</svg>
